@@ -1,0 +1,16 @@
+learner_id,topic,minutes,score
+L01,Python,45,72
+L02,Data,65,84
+L03,Python,30,61
+L04,AI,90,92
+L05,Data,40,75
+L06,AI,55,82
+L07,Python,50,78
+L08,Data,70,88
+L09,AI,35,
+L10,Python,,69
+L11,Data,80,90
+L12,AI,60,86
+L02,Data,65,84
+L13,Python,25,58
+L14,AI,85,94
