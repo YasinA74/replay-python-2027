@@ -6,7 +6,7 @@ Treat others respectfully, use inclusive language, welcome questions, respect pr
 
 ## Reporting and response
 
-Report a concern privately to **Yasin Ahmed, event organizer and Code of Conduct contact**, in person or by emailing **hello@revivalsegypt.com** with the subject “RePlay Python — Code of Conduct”. If the concern involves the contact, ask another on-site organizer privately to escalate the report to an uninvolved organizer. A contact announcement will also be made at registration.
+Report a concern privately by emailing **hello@revivalsegypt.com** with the subject “RePlay Python — Code of Conduct”. If the concern involves the contact, ask another on-site organizer privately to escalate the report to an uninvolved organizer. A contact announcement will also be made at registration.
 
 Include what happened, where and when, and any support you need. You do not need to gather evidence or confront anyone before reporting. Reports will be handled discreetly and shared only with those needed to respond. Retaliation against reporters or witnesses is prohibited.
 
